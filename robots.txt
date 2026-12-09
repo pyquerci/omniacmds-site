@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omniacmds.querci.ovh/sitemap.xml
