@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About - OmniaCMDs</title>
+<meta name="description" content="Keep your Windows session awake and turn ALT + a key into any command.">
+<link rel="icon" href="../../assets/icons/icon.svg">
+<link rel="alternate" hreflang="en" href="https://omniacmds.querci.ovh/languages/en/about.html"><link rel="alternate" hreflang="it" href="https://omniacmds.querci.ovh/languages/it/about.html"><link rel="alternate" hreflang="es" href="https://omniacmds.querci.ovh/languages/es/about.html"><link rel="alternate" hreflang="x-default" href="https://omniacmds.querci.ovh/languages/en/about.html">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../../assets/icons/icon.svg" alt=""><span>OmniaCMDs</span></a>
+  <nav class="menu"><a href="index.html">Home</a><a href="download.html">Download</a><a href="docs.html">Docs</a><a href="tutorials.html">Tutorials</a><a href="about.html" aria-current="page">About</a><a href="donate.html">Donate</a></nav>
+  <nav class="lang" aria-label="Language"><span aria-current="true" title="English">EN</span> <a href="../it/about.html" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a> <a href="../es/about.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a></nav>
+</div></header>
+<main id="main">
+<section class="band mist about-top"><div class="wrap split">
+  <div>
+    <h1>About</h1>
+    <p class="lede">Where OmniaCMDs comes from, who made it, and what it is built on.</p>
+    <h2>How it started</h2>
+    <div class="story"><p>OmniaCMDs was born in 2022 as a personal project to overcome everyday frustrations when working with remote systems. Originally called pyTrick, it started as a simple command-line tool and gradually evolved into a collection of utilities, including anti-idle, keyboard mapping, and solutions to overly restrictive software policies.</p><p>Over time, it grew into what you see today: a fully featured application with a graphical interface.</p><p>What started as a personal workaround is now shared in the hope of making other people's workflows easier, smoother, and more efficient. Enjoy using OmniaCMDs!</p></div>
+  </div>
+  <div class="shot carousel" data-every="6000">
+    <div class="stage"><div class="track"><figure class="slide" data-caption="pyTrick - The first version of OmniaCMDs, command line only"><img src="../../assets/img/en/about-2022.png" alt="pyTrick - The first version of OmniaCMDs, command line only"></figure><figure class="slide" data-caption="OmniaCMDs - The professional version, with a graphical interface"><img src="../../assets/img/en/about-2026.png" alt="OmniaCMDs - The professional version, with a graphical interface"></figure></div><span class="hint left" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span><span class="hint right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span></div>
+    <p class="said"></p>
+    <p class="dots"><button type="button" aria-label="pyTrick - The first version of OmniaCMDs, command line only"></button><button type="button" aria-label="OmniaCMDs - The professional version, with a graphical interface"></button><button class="hold" type="button" aria-label="Pause or resume the slideshow"><svg class="two" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="4.5" width="4" height="15" rx="1.2"/><rect x="13.5" y="4.5" width="4" height="15" rx="1.2"/></svg><svg class="one" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5l11 6.5-11 6.5z"/></svg></button></p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap credits">
+  <div>
+    <h2>Who made this</h2>
+    <p>OmniaCMDs is written and maintained by Andrea Querci. It is free software under the <a href='https://www.gnu.org/licenses/gpl-3.0.html' rel='noreferrer'>GNU GPL v3</a>: read the source, change it, share it. The text and the images of this website are released under <a href='https://creativecommons.org/licenses/by/4.0/' rel='noreferrer'>CC BY 4.0</a>.</p>
+  </div>
+  <ul class="social"><li><a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/github.svg" alt="">GitHub</a></li><li><a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/youtube.svg" alt="">YouTube</a></li><li><a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/linkedin.svg" alt="">LinkedIn</a></li><li><a href="blog.html"><img src="../../assets/icons/blog.svg" alt="">Blog</a></li></ul>
+</div></section>
+</main>
+<script>
+document.querySelectorAll(".lang a[hreflang]").forEach(function (link) {
+  link.addEventListener("click", function () {
+    try { localStorage.setItem("lang", link.getAttribute("hreflang")); } catch (e) { }
+  });
+});
+</script><script src="../../assets/carousel.js"></script>
+<footer class="foot"><div class="wrap">
+  <p>OmniaCMDs v1.0.0 - Free software under the GNU GPL v3.</p>
+  <p class="foot-links"><a href="docs.html">Docs</a> · <a href="donate.html">Donate</a> · <a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="blog.html">Blog</a></p>
+</div></footer>
+</body>
+</html>
