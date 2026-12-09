@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog - OmniaCMDs</title>
+<meta name="description" content="Mantieni attiva la tua sessione di Windows e trasforma ALT + un tasto in qualsiasi comando.">
+<link rel="icon" href="../../assets/icons/icon.svg">
+<link rel="alternate" hreflang="en" href="https://omniacmds.querci.ovh/languages/en/blog.html"><link rel="alternate" hreflang="it" href="https://omniacmds.querci.ovh/languages/it/blog.html"><link rel="alternate" hreflang="es" href="https://omniacmds.querci.ovh/languages/es/blog.html"><link rel="alternate" hreflang="x-default" href="https://omniacmds.querci.ovh/languages/en/blog.html">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../../assets/icons/icon.svg" alt=""><span>OmniaCMDs</span></a>
+  <nav class="menu"><a href="index.html">Home</a><a href="download.html">Download</a><a href="docs.html">Documentazione</a><a href="tutorials.html">Tutorial</a><a href="about.html">Informazioni</a><a href="donate.html">Dona</a></nav>
+  <nav class="lang" aria-label="Lingua"><a href="../en/blog.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a> <span aria-current="true" title="Italiano">IT</span> <a href="../es/blog.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a></nav>
+</div></header>
+<main id="main">
+<section class="band soon-page"><div class="wrap">
+  <div class="soon-card">
+    <p class="soon-tag"><span class="pulse" aria-hidden="true"></span>Lavori in corso</p>
+    <h1>Il blog arriverà presto</h1>
+    <p class="lede">Questa sezione è in costruzione. Nel frattempo, la documentazione spiega tutto quello che fa l'app.</p>
+    <p class="soon-actions">
+      <a class="button" href="docs.html">Leggi la documentazione</a>
+      <a class="button quiet" href="download.html">Scarica OmniaCMDs</a>
+    </p>
+  </div>
+</div></section>
+</main>
+<script>
+document.querySelectorAll(".lang a[hreflang]").forEach(function (link) {
+  link.addEventListener("click", function () {
+    try { localStorage.setItem("lang", link.getAttribute("hreflang")); } catch (e) { }
+  });
+});
+</script>
+<footer class="foot"><div class="wrap">
+  <p>OmniaCMDs v1.0.0 - Software libero con licenza GNU GPL v3.</p>
+  <p class="foot-links"><a href="docs.html">Documentazione</a> · <a href="donate.html">Dona</a> · <a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="blog.html">Blog</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donate - OmniaCMDs</title>
+<meta name="description" content="Keep your Windows session awake and turn ALT + a key into any command.">
+<link rel="icon" href="../../assets/icons/icon.svg">
+<link rel="alternate" hreflang="en" href="https://omniacmds.querci.ovh/languages/en/donate.html"><link rel="alternate" hreflang="it" href="https://omniacmds.querci.ovh/languages/it/donate.html"><link rel="alternate" hreflang="es" href="https://omniacmds.querci.ovh/languages/es/donate.html"><link rel="alternate" hreflang="x-default" href="https://omniacmds.querci.ovh/languages/en/donate.html">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../../assets/icons/icon.svg" alt=""><span>OmniaCMDs</span></a>
+  <nav class="menu"><a href="index.html">Home</a><a href="download.html">Download</a><a href="docs.html">Docs</a><a href="tutorials.html">Tutorials</a><a href="about.html">About</a><a href="donate.html" aria-current="page">Donate</a></nav>
+  <nav class="lang" aria-label="Language"><span aria-current="true" title="English">EN</span> <a href="../it/donate.html" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a> <a href="../es/donate.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a></nav>
+</div></header>
+<main id="main">
+<section class="band"><div class="wrap">
+  <h1>Support the project</h1>
+  <p class="lede">OmniaCMDs is free, has no ads and no paid version. If it saves you time, a coffee is welcome.</p>
+  <div class="ways"><article class="way paypal"><p class="way-tag">Account or card</p><h3>PayPal</h3><p>One-off or recurring, in any currency. PayPal keeps a small fee.</p><div class="way-go"><a class="button paypal" href="https://paypal.me/pyquerci" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/paypal.svg" alt=""><span>Donate with PayPal</span></a></div></article><article class="way coffee"><p class="way-tag">Card</p><h3>Buy Me a Coffee</h3><p>A card payment, the quick way. The platform keeps a small fee.</p><div class="way-go"><a class="button coffee" href="https://buymeacoffee.com/pyquerci" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/coffee.svg" alt=""><span>Buy me a coffee</span></a></div></article><article class="way bank"><p class="way-tag free">No fees</p><h3>Bank transfer</h3><p>Inside the SEPA area a transfer is usually free on both sides: every cent arrives.</p><div class="way-go"><dl class="account"><div class="row"><dt>IBAN</dt><dd><span class="value code">IT60Y0347501605000338088206</span><button class="copy" type="button" data-copy="IT60Y0347501605000338088206" aria-label="Copy IBAN" title="Copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="done">Copied</span></button></dd></div><div class="row"><dt>BIC / SWIFT</dt><dd><span class="value code">INGBITD1XXX</span><button class="copy" type="button" data-copy="INGBITD1XXX" aria-label="Copy BIC / SWIFT" title="Copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="done">Copied</span></button></dd></div><div class="row"><dt>Account holder</dt><dd><span class="value">Andrea Querci</span><button class="copy" type="button" data-copy="Andrea Querci" aria-label="Copy Account holder" title="Copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="done">Copied</span></button></dd></div></dl></div></article></div>
+  <p class="thanks">Thank you! It genuinely helps.</p>
+</div></section>
+
+<section class="band mist"><div class="wrap credits">
+  <div>
+    <h2>Who made this</h2>
+    <p>OmniaCMDs is written and maintained by Andrea Querci. It is free software under the GNU GPL v3.</p>
+  </div>
+  <ul class="social"><li><a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/github.svg" alt="">GitHub</a></li><li><a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/youtube.svg" alt="">YouTube</a></li><li><a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/linkedin.svg" alt="">LinkedIn</a></li><li><a href="blog.html"><img src="../../assets/icons/blog.svg" alt="">Blog</a></li></ul>
+</div></section>
+</main>
+<script>
+document.querySelectorAll(".lang a[hreflang]").forEach(function (link) {
+  link.addEventListener("click", function () {
+    try { localStorage.setItem("lang", link.getAttribute("hreflang")); } catch (e) { }
+  });
+});
+</script><script>
+document.querySelectorAll("button.copy").forEach(function (button) {
+  button.addEventListener("click", function () {
+    var value = button.getAttribute("data-copy");
+    function done() {
+      button.classList.add("ok");
+      setTimeout(function () { button.classList.remove("ok"); }, 1600);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(value).then(done, fallback);
+    } else {
+      fallback();
+    }
+    function fallback() {
+      var area = document.createElement("textarea");
+      area.value = value; area.setAttribute("readonly", "");
+      area.style.position = "fixed"; area.style.opacity = "0";
+      document.body.appendChild(area); area.select();
+      try { document.execCommand("copy"); done(); } catch (e) { }
+      area.remove();
+    }
+  });
+});
+</script>
+<footer class="foot"><div class="wrap">
+  <p>OmniaCMDs v1.0.0 - Free software under the GNU GPL v3.</p>
+  <p class="foot-links"><a href="docs.html">Docs</a> · <a href="donate.html">Donate</a> · <a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="blog.html">Blog</a></p>
+</div></footer>
+</body>
+</html>

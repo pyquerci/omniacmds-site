@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informazioni - OmniaCMDs</title>
+<meta name="description" content="Mantieni attiva la tua sessione di Windows e trasforma ALT + un tasto in qualsiasi comando.">
+<link rel="icon" href="../../assets/icons/icon.svg">
+<link rel="alternate" hreflang="en" href="https://omniacmds.querci.ovh/languages/en/about.html"><link rel="alternate" hreflang="it" href="https://omniacmds.querci.ovh/languages/it/about.html"><link rel="alternate" hreflang="es" href="https://omniacmds.querci.ovh/languages/es/about.html"><link rel="alternate" hreflang="x-default" href="https://omniacmds.querci.ovh/languages/en/about.html">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../../assets/icons/icon.svg" alt=""><span>OmniaCMDs</span></a>
+  <nav class="menu"><a href="index.html">Home</a><a href="download.html">Download</a><a href="docs.html">Documentazione</a><a href="tutorials.html">Tutorial</a><a href="about.html" aria-current="page">Informazioni</a><a href="donate.html">Dona</a></nav>
+  <nav class="lang" aria-label="Lingua"><a href="../en/about.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a> <span aria-current="true" title="Italiano">IT</span> <a href="../es/about.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a></nav>
+</div></header>
+<main id="main">
+<section class="band mist about-top"><div class="wrap split">
+  <div>
+    <h1>Informazioni</h1>
+    <p class="lede">Da dove nasce OmniaCMDs, chi l'ha realizzato e su cosa si basa.</p>
+    <h2>Com'è nato</h2>
+    <div class="story"><p>OmniaCMDs è nato nel 2022 come progetto personale, per superare le difficoltà di tutti i giorni nel lavoro su sistemi remoti. All'inizio si chiamava pyTrick ed era un semplice strumento a riga di comando, che col tempo è diventato una raccolta di utilità: anti-idle, mappatura della tastiera e soluzioni a politiche software troppo restrittive.</p><p>Passo dopo passo è cresciuto fino a diventare quello che vedi oggi: un'applicazione completa, con un'interfaccia grafica.</p><p>Quella che era nata come una soluzione personale ora è condivisa, con la speranza di rendere il lavoro di altri più semplice, fluido ed efficiente. Buon lavoro con OmniaCMDs!</p></div>
+  </div>
+  <div class="shot carousel" data-every="6000">
+    <div class="stage"><div class="track"><figure class="slide" data-caption="pyTrick - La prima versione di OmniaCMDs, solo da riga di comando"><img src="../../assets/img/it/about-2022.png" alt="pyTrick - La prima versione di OmniaCMDs, solo da riga di comando"></figure><figure class="slide" data-caption="OmniaCMDs - La versione professionale, con interfaccia grafica"><img src="../../assets/img/it/about-2026.png" alt="OmniaCMDs - La versione professionale, con interfaccia grafica"></figure></div><span class="hint left" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span><span class="hint right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span></div>
+    <p class="said"></p>
+    <p class="dots"><button type="button" aria-label="pyTrick - La prima versione di OmniaCMDs, solo da riga di comando"></button><button type="button" aria-label="OmniaCMDs - La versione professionale, con interfaccia grafica"></button><button class="hold" type="button" aria-label="Metti in pausa o riprendi la presentazione"><svg class="two" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="4.5" width="4" height="15" rx="1.2"/><rect x="13.5" y="4.5" width="4" height="15" rx="1.2"/></svg><svg class="one" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5l11 6.5-11 6.5z"/></svg></button></p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap credits">
+  <div>
+    <h2>Chi l'ha realizzato</h2>
+    <p>OmniaCMDs è sviluppato e mantenuto da Andrea Querci. È software libero con licenza <a href='https://www.gnu.org/licenses/gpl-3.0.html' rel='noreferrer'>GNU GPL v3</a>: puoi leggere il codice, modificarlo e condividerlo. I testi e le immagini di questo sito sono rilasciati con licenza <a href='https://creativecommons.org/licenses/by/4.0/' rel='noreferrer'>CC BY 4.0</a>.</p>
+  </div>
+  <ul class="social"><li><a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/github.svg" alt="">GitHub</a></li><li><a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/youtube.svg" alt="">YouTube</a></li><li><a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/linkedin.svg" alt="">LinkedIn</a></li><li><a href="blog.html"><img src="../../assets/icons/blog.svg" alt="">Blog</a></li></ul>
+</div></section>
+</main>
+<script>
+document.querySelectorAll(".lang a[hreflang]").forEach(function (link) {
+  link.addEventListener("click", function () {
+    try { localStorage.setItem("lang", link.getAttribute("hreflang")); } catch (e) { }
+  });
+});
+</script><script src="../../assets/carousel.js"></script>
+<footer class="foot"><div class="wrap">
+  <p>OmniaCMDs v1.0.0 - Software libero con licenza GNU GPL v3.</p>
+  <p class="foot-links"><a href="docs.html">Documentazione</a> · <a href="donate.html">Dona</a> · <a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="blog.html">Blog</a></p>
+</div></footer>
+</body>
+</html>
