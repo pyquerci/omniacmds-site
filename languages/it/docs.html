@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documentazione - OmniaCMDs</title>
+<meta name="description" content="Mantieni attiva la tua sessione di Windows e trasforma ALT + un tasto in qualsiasi comando.">
+<link rel="icon" href="../../assets/icons/icon.svg">
+<link rel="alternate" hreflang="en" href="https://omniacmds.querci.ovh/languages/en/docs.html"><link rel="alternate" hreflang="it" href="https://omniacmds.querci.ovh/languages/it/docs.html"><link rel="alternate" hreflang="es" href="https://omniacmds.querci.ovh/languages/es/docs.html"><link rel="alternate" hreflang="x-default" href="https://omniacmds.querci.ovh/languages/en/docs.html">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../../assets/icons/icon.svg" alt=""><span>OmniaCMDs</span></a>
+  <nav class="menu"><a href="index.html">Home</a><a href="download.html">Download</a><a href="docs.html" aria-current="page">Documentazione</a><a href="tutorials.html">Tutorial</a><a href="about.html">Informazioni</a><a href="donate.html">Dona</a></nav>
+  <nav class="lang" aria-label="Lingua"><a href="../en/docs.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a> <span aria-current="true" title="Italiano">IT</span> <a href="../es/docs.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a></nav>
+</div></header>
+<main id="main">
+<section class="band"><div class="wrap">
+  <h1>Documentazione</h1>
+  <p class="lede">Il manuale completo di OmniaCMDs, tradotto in tre lingue: inglese, italiano e spagnolo.</p>
+  <div class="manuals">
+    <div class="face">
+      <img src="../../assets/icons/documentation.svg" alt="">
+      <div>
+        <p class="version">Manuale utente</p>
+        <p class="meta">v1.0.0 · PDF · 3 lingue</p>
+      </div>
+    </div>
+    <div class="picks">
+      <details class="pick">
+        <summary class="button">Leggi online<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul class="pick-list"><li><a href="../../files/OmniaCMDs_Documentation_IT.pdf" target="_blank" rel="noopener"><span class="code">IT</span><span class="name">Italiano<small>in arrivo · PDF · 227 KB</small></span></a></li><li><a href="../../files/OmniaCMDs_Documentation_EN.pdf" target="_blank" rel="noopener"><span class="code">EN</span><span class="name">English<small>29 pages · PDF · 530 KB</small></span></a></li><li><a href="../../files/OmniaCMDs_Documentation_ES.pdf" target="_blank" rel="noopener"><span class="code">ES</span><span class="name">Español<small>próximamente · PDF · 241 KB</small></span></a></li></ul>
+      </details>
+      <details class="pick">
+        <summary class="button quiet">Scarica<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul class="pick-list"><li><a href="../../files/OmniaCMDs_Documentation_IT.zip" download="OmniaCMDs_Documentation_IT.zip"><span class="code">IT</span><span class="name">Italiano<small>in arrivo · ZIP · 211 KB</small></span></a></li><li><a href="../../files/OmniaCMDs_Documentation_EN.zip" download="OmniaCMDs_Documentation_EN.zip"><span class="code">EN</span><span class="name">English<small>29 pages · ZIP · 265 KB</small></span></a></li><li><a href="../../files/OmniaCMDs_Documentation_ES.zip" download="OmniaCMDs_Documentation_ES.zip"><span class="code">ES</span><span class="name">Español<small>próximamente · ZIP · 222 KB</small></span></a></li></ul>
+      </details>
+    </div>
+  </div>
+</div></section>
+</main>
+<script>
+document.querySelectorAll(".lang a[hreflang]").forEach(function (link) {
+  link.addEventListener("click", function () {
+    try { localStorage.setItem("lang", link.getAttribute("hreflang")); } catch (e) { }
+  });
+});
+</script><script>
+var picks = document.querySelectorAll("details.pick");
+picks.forEach(function (pick) {
+  pick.addEventListener("toggle", function () {
+    if (pick.open) picks.forEach(function (other) { if (other !== pick) other.open = false; });
+  });
+});
+document.addEventListener("click", function (event) {
+  picks.forEach(function (pick) { if (!pick.contains(event.target)) pick.open = false; });
+});
+document.addEventListener("keydown", function (event) {
+  if (event.key !== "Escape") return;
+  picks.forEach(function (pick) {
+    if (pick.open) { pick.open = false; pick.querySelector("summary").focus(); }
+  });
+});
+</script>
+<footer class="foot"><div class="wrap">
+  <p>OmniaCMDs v1.0.0 - Software libero con licenza GNU GPL v3.</p>
+  <p class="foot-links"><a href="docs.html">Documentazione</a> · <a href="donate.html">Dona</a> · <a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="blog.html">Blog</a></p>
+</div></footer>
+</body>
+</html>

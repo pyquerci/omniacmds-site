@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descarga - OmniaCMDs</title>
+<meta name="description" content="Mantén activa tu sesión de Windows y convierte ALT + una tecla en cualquier comando.">
+<link rel="icon" href="../../assets/icons/icon.svg">
+<link rel="alternate" hreflang="en" href="https://omniacmds.querci.ovh/languages/en/download.html"><link rel="alternate" hreflang="it" href="https://omniacmds.querci.ovh/languages/it/download.html"><link rel="alternate" hreflang="es" href="https://omniacmds.querci.ovh/languages/es/download.html"><link rel="alternate" hreflang="x-default" href="https://omniacmds.querci.ovh/languages/en/download.html">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../../assets/icons/icon.svg" alt=""><span>OmniaCMDs</span></a>
+  <nav class="menu"><a href="index.html">Inicio</a><a href="download.html" aria-current="page">Descarga</a><a href="docs.html">Documentación</a><a href="tutorials.html">Tutoriales</a><a href="about.html">Acerca de</a><a href="donate.html">Donar</a></nav>
+  <nav class="lang" aria-label="Idioma"><a href="../en/download.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a> <a href="../it/download.html" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a> <span aria-current="true" title="Español">ES</span></nav>
+</div></header>
+<main id="main">
+<section class="band"><div class="wrap">
+  <h1>Descarga</h1>
+  <p class="lede">No se instala nada: descomprime la carpeta donde quieras, incluso en una memoria USB, y ábrela.</p>
+  <div class="release">
+    <div class="face">
+      <img src="../../assets/icons/box.svg" alt="">
+      <div>
+        <p class="version">Versión 1.0.0</p>
+        <p class="meta">Windows 10 y 11 · 64 bits · GNU GPL v3</p>
+      </div>
+    </div>
+    <div class="go"><a class="button" href="../../files/OmniaCMDs_v1.0.0.zip" download="OmniaCMDs_v1.0.0.zip"
+        type="application/zip">Descargar para Windows</a></div>
+  </div>
+  <div class="grid three"><article class="note-card"><h3>Primer inicio</h3><p>La aplicación crea <code>config/</code> en el primer inicio. Si borras un archivo de esa carpeta, aparece uno nuevo en su lugar.</p></article><article class="note-card"><h3>Leer la pantalla</h3><p>El comando <code>tesseract</code> necesita Tesseract OCR, que se instala aparte con los paquetes de idioma que quieras.</p><p><a href="https://github.com/UB-Mannheim/tesseract/wiki" rel="noreferrer">Tesseract para Windows</a></p></article><article class="note-card"><h3>Código abierto</h3><p>El código, las incidencias y cada versión, cada una con su ejecutable compilado, están en GitHub.</p><p><a href="https://github.com/pyquerci/OmniaCMDs" rel="noreferrer">pyquerci/OmniaCMDs</a></p></article></div>
+</div></section>
+</main>
+<script>
+document.querySelectorAll(".lang a[hreflang]").forEach(function (link) {
+  link.addEventListener("click", function () {
+    try { localStorage.setItem("lang", link.getAttribute("hreflang")); } catch (e) { }
+  });
+});
+</script>
+<footer class="foot"><div class="wrap">
+  <p>OmniaCMDs v1.0.0 - Software libre bajo la licencia GNU GPL v3.</p>
+  <p class="foot-links"><a href="docs.html">Documentación</a> · <a href="donate.html">Donar</a> · <a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="blog.html">Blog</a></p>
+</div></footer>
+</body>
+</html>

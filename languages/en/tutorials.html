@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorials - OmniaCMDs</title>
+<meta name="description" content="Keep your Windows session awake and turn ALT + a key into any command.">
+<link rel="icon" href="../../assets/icons/icon.svg">
+<link rel="alternate" hreflang="en" href="https://omniacmds.querci.ovh/languages/en/tutorials.html"><link rel="alternate" hreflang="it" href="https://omniacmds.querci.ovh/languages/it/tutorials.html"><link rel="alternate" hreflang="es" href="https://omniacmds.querci.ovh/languages/es/tutorials.html"><link rel="alternate" hreflang="x-default" href="https://omniacmds.querci.ovh/languages/en/tutorials.html">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../../assets/icons/icon.svg" alt=""><span>OmniaCMDs</span></a>
+  <nav class="menu"><a href="index.html">Home</a><a href="download.html">Download</a><a href="docs.html">Docs</a><a href="tutorials.html" aria-current="page">Tutorials</a><a href="about.html">About</a><a href="donate.html">Donate</a></nav>
+  <nav class="lang" aria-label="Language"><span aria-current="true" title="English">EN</span> <a href="../it/tutorials.html" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a> <a href="../es/tutorials.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a></nav>
+</div></header>
+<main id="main">
+<section class="band soon-page"><div class="wrap">
+  <div class="soon-card">
+    <p class="soon-tag"><span class="pulse" aria-hidden="true"></span>Work in progress</p>
+    <h1>Tutorials are coming soon</h1>
+    <p class="lede">This section is under construction. In the meantime, the documentation explains everything the app does.</p>
+    <p class="soon-actions">
+      <a class="button" href="docs.html">Read the documentation</a>
+      <a class="button quiet" href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer"><img src="../../assets/icons/youtube.svg" alt=""><span>Go to the YouTube channel</span></a>
+    </p>
+  </div>
+</div></section>
+</main>
+<script>
+document.querySelectorAll(".lang a[hreflang]").forEach(function (link) {
+  link.addEventListener("click", function () {
+    try { localStorage.setItem("lang", link.getAttribute("hreflang")); } catch (e) { }
+  });
+});
+</script><script>
+(function () {
+  var player = document.querySelector("dialog.player");
+  if (!player || !player.showModal || location.protocol === "file:") return;
+  var frame = player.querySelector(".player-frame");
+  var open = player.querySelector(".player-open");
+  function shut() { player.close(); }
+  player.addEventListener("close", function () { frame.innerHTML = ""; });
+  player.addEventListener("click", function (event) { if (event.target === player) shut(); });
+  player.querySelector(".player-close").addEventListener("click", shut);
+  document.addEventListener("keydown", function (event) { if (event.key === "Escape" && player.open) shut(); });
+  document.querySelectorAll(".clip[data-clip]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      var video = document.createElement("iframe");
+      video.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.clip + "?autoplay=1&rel=0";
+      video.title = link.getAttribute("aria-label");
+      video.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      video.referrerPolicy = "strict-origin-when-cross-origin";
+      video.allowFullscreen = true;
+      frame.innerHTML = "";
+      frame.appendChild(video);
+      open.href = link.href;
+      player.showModal();
+      player.querySelector(".player-close").focus();
+    });
+  });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <p>OmniaCMDs v1.0.0 - Free software under the GNU GPL v3.</p>
+  <p class="foot-links"><a href="docs.html">Docs</a> · <a href="donate.html">Donate</a> · <a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="blog.html">Blog</a></p>
+</div></footer>
+</body>
+</html>
