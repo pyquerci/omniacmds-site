@@ -711,3 +711,28 @@ dialog.player::backdrop { background: rgba(8, 14, 22, 0.82); backdrop-filter: bl
 .grid.four .video h3 { font-size: 1rem; line-height: 1.35; }
 .grid.four .video p:last-child { font-size: 0.9rem; line-height: 1.55; margin: 0; }
 .lede kbd, .piece p kbd, p kbd { padding: 0.02em 0.4em; font-size: 0.8em; line-height: 1.4; border-bottom-width: 1px; vertical-align: 0.06em; }
+.reel { position: relative; }
+.reel-track {
+  display: grid; grid-auto-flow: column; gap: 1.2rem; overflow-x: auto; scroll-snap-type: x mandatory;
+  scroll-behavior: smooth; scrollbar-width: none; padding: 0.2rem 0.1rem 0.4rem;
+  grid-auto-columns: calc((100% - 3 * 1.2rem) / 4);
+}
+.reel-track::-webkit-scrollbar { display: none; }
+.reel-track .video { scroll-snap-align: start; }
+@media (max-width: 979px) { .reel-track { grid-auto-columns: calc((100% - 1.2rem) / 2); } }
+@media (max-width: 559px) { .reel-track { grid-auto-columns: 85%; } }
+.reel-track .video { padding: 0.9rem 0.9rem 1.1rem; }
+.reel-track .video .clip { margin-bottom: 0.9rem; border-radius: 7px; }
+.reel-track .video .play { width: 48px; height: 34px; border-radius: 9px; }
+.reel-track .video h3 { font-size: 1rem; line-height: 1.35; margin-bottom: 0; }
+.reel-move {
+  position: absolute; top: 34%; z-index: 2; width: 42px; height: 42px; border-radius: 50%;
+  border: 1px solid var(--rule); background: #fff; color: var(--ink); font-size: 1.6rem; line-height: 1;
+  box-shadow: 0 6px 18px -8px rgba(14, 27, 40, 0.45); cursor: pointer; display: grid; place-items: center; padding-bottom: 0.15rem;
+}
+.reel-move[data-step="-1"] { left: -20px; }
+.reel-move[data-step="1"] { right: -20px; }
+.reel-move:hover { border-color: var(--accent); color: var(--accent); }
+.reel-move:disabled { opacity: 0; pointer-events: none; }
+.reel-move[hidden] { display: none; }
+@media (max-width: 700px) { .reel-move[data-step="-1"] { left: -6px; } .reel-move[data-step="1"] { right: -6px; } }
