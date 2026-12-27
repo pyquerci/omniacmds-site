@@ -21,7 +21,11 @@
 <section class="band"><div class="wrap">
   <h1>Tutorial</h1>
   <p class="lede">Video leggeri, brevi e semplici. Lo scopo è quello di mostrare le funzionalità di OmniaCMDs nella vita reale. I video sono in inglese. Per tutti i dettagli c'è la documentazione.</p>
-  <div class="grid four videos"><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=sj1XOU5p314" data-clip="sj1XOU5p314" target="_blank" rel="noopener noreferrer" aria-label="Riproduci: Inviare testo a un desktop remoto quando il copia e incolla è proibito"><img src="https://i.ytimg.com/vi/sj1XOU5p314/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Key Mapper</p><h3>Inviare testo a un desktop remoto quando il copia e incolla è proibito</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=ZaroOQ8HvCs" data-clip="ZaroOQ8HvCs" target="_blank" rel="noopener noreferrer" aria-label="Riproduci: Scrivere in automatico nome utente, password cifrata e OTP"><img src="https://i.ytimg.com/vi/ZaroOQ8HvCs/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Key Mapper</p><h3>Scrivere in automatico nome utente, password cifrata e OTP</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=3a9F3g8--hw" data-clip="3a9F3g8--hw" target="_blank" rel="noopener noreferrer" aria-label="Riproduci: Teams sempre verde e strumenti di difesa contro i bossware"><img src="https://i.ytimg.com/vi/3a9F3g8--hw/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Anti Idle</p><h3>Teams sempre verde e strumenti di difesa contro i bossware</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=VyQdPAfSjok" data-clip="VyQdPAfSjok" target="_blank" rel="noopener noreferrer" aria-label="Riproduci: Copiare testo cinese dallo schermo con Tesseract OCR"><img src="https://i.ytimg.com/vi/VyQdPAfSjok/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Snipping</p><h3>Copiare testo cinese dallo schermo con Tesseract OCR</h3></article></div>
+  <div class="reel">
+    <button type="button" class="reel-move" data-step="-1" aria-label="Video precedenti" hidden>‹</button>
+    <div class="videos reel-track"><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=PMSqzNSTITA" data-clip="PMSqzNSTITA" target="_blank" rel="noopener noreferrer" aria-label="Riproduci: Screenshot automatici con un clic"><img src="https://i.ytimg.com/vi/PMSqzNSTITA/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Key Mapper</p><h3>Screenshot automatici con un clic</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=sj1XOU5p314" data-clip="sj1XOU5p314" target="_blank" rel="noopener noreferrer" aria-label="Riproduci: Inviare testo a un desktop remoto quando il copia e incolla è proibito"><img src="https://i.ytimg.com/vi/sj1XOU5p314/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Key Mapper</p><h3>Inviare testo a un desktop remoto quando il copia e incolla è proibito</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=ZaroOQ8HvCs" data-clip="ZaroOQ8HvCs" target="_blank" rel="noopener noreferrer" aria-label="Riproduci: Scrivere in automatico nome utente, password cifrata e OTP"><img src="https://i.ytimg.com/vi/ZaroOQ8HvCs/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Key Mapper</p><h3>Scrivere in automatico nome utente, password cifrata e OTP</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=3a9F3g8--hw" data-clip="3a9F3g8--hw" target="_blank" rel="noopener noreferrer" aria-label="Riproduci: Teams sempre verde e strumenti di difesa contro i bossware"><img src="https://i.ytimg.com/vi/3a9F3g8--hw/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Anti Idle</p><h3>Teams sempre verde e strumenti di difesa contro i bossware</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=VyQdPAfSjok" data-clip="VyQdPAfSjok" target="_blank" rel="noopener noreferrer" aria-label="Riproduci: Copiare testo cinese dallo schermo con Tesseract OCR"><img src="https://i.ytimg.com/vi/VyQdPAfSjok/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Snipping</p><h3>Copiare testo cinese dallo schermo con Tesseract OCR</h3></article></div>
+    <button type="button" class="reel-move" data-step="1" aria-label="Video successivi" hidden>›</button>
+  </div>
   <div class="panel channel">
     <span class="channel-mark"><img src="../../assets/icons/youtube.svg" alt=""></span>
     <div>
@@ -45,6 +49,29 @@
 </dialog>
 </main>
 <script>
+(function () {
+  var track = document.querySelector(".reel-track");
+  if (!track) return;
+  var moves = document.querySelectorAll(".reel-move");
+  function update() {
+    var more = track.scrollWidth > track.clientWidth + 2;
+    moves.forEach(function (move) {
+      move.hidden = !more;
+      var forward = move.dataset.step === "1";
+      move.disabled = forward ? track.scrollLeft + track.clientWidth >= track.scrollWidth - 2 : track.scrollLeft <= 2;
+    });
+  }
+  moves.forEach(function (move) {
+    move.addEventListener("click", function () {
+      var card = track.querySelector(".video");
+      var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      track.scrollBy({ left: Number(move.dataset.step) * (card.offsetWidth + gap), behavior: "smooth" });
+    });
+  });
+  track.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+})();
 (function () {
   var player = document.querySelector("dialog.player");
   if (!player || !player.showModal || location.protocol === "file:") return;
