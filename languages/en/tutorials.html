@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorials - OmniaCMDs</title>
+<meta name="description" content="Keep your Windows session awake and turn ALT + a key into any command.">
+<link rel="canonical" href="https://omniacmds.querci.ovh/languages/en/tutorials.html">
+<link rel="icon" href="../../assets/icons/icon.svg">
+<link rel="alternate" hreflang="en" href="https://omniacmds.querci.ovh/languages/en/tutorials.html"><link rel="alternate" hreflang="it" href="https://omniacmds.querci.ovh/languages/it/tutorials.html"><link rel="alternate" hreflang="es" href="https://omniacmds.querci.ovh/languages/es/tutorials.html"><link rel="alternate" hreflang="x-default" href="https://omniacmds.querci.ovh/languages/en/tutorials.html">
+<link rel="stylesheet" href="../../assets/style.css?v=2b79f0a9">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="../../assets/icons/icon.svg" alt=""><span>OmniaCMDs</span></a>
+  <nav class="menu"><a href="index.html">Home</a><a href="download.html">Download</a><a href="docs.html">Docs</a><a href="tutorials.html" aria-current="page">Tutorials</a><a href="about.html">About</a><a href="donate.html">Donate</a></nav>
+  <nav class="lang" aria-label="Language"><span aria-current="true" title="English">EN</span> <a href="../it/tutorials.html" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a> <a href="../es/tutorials.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a></nav>
+</div></header>
+<main id="main">
+<section class="band"><div class="wrap">
+  <h1>Tutorials</h1>
+  <p class="lede">Short, simple videos that show real cases, each with a clear goal. The videos are in English. For every detail, read the documentation.</p>
+  <div class="reel">
+    <button type="button" class="reel-move" data-step="-1" aria-label="Previous videos" hidden>‹</button>
+    <div class="videos reel-track"><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=RgUlQ-0IrR0" data-clip="RgUlQ-0IrR0" target="_blank" rel="noopener noreferrer" aria-label="Play: Automate Screenshots with One Click"><img src="https://i.ytimg.com/vi/RgUlQ-0IrR0/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Key Mapper</p><h3>Automate Screenshots with One Click</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=sj1XOU5p314" data-clip="sj1XOU5p314" target="_blank" rel="noopener noreferrer" aria-label="Play: Send Text to a Remote Desktop When Clipboard Is Blocked"><img src="https://i.ytimg.com/vi/sj1XOU5p314/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Key Mapper</p><h3>Send Text to a Remote Desktop When Clipboard Is Blocked</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=ZaroOQ8HvCs" data-clip="ZaroOQ8HvCs" target="_blank" rel="noopener noreferrer" aria-label="Play: Auto Type Username, Password and OTP"><img src="https://i.ytimg.com/vi/ZaroOQ8HvCs/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Key Mapper</p><h3>Auto Type Username, Password and OTP</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=3a9F3g8--hw" data-clip="3a9F3g8--hw" target="_blank" rel="noopener noreferrer" aria-label="Play: Keep Teams Green and Stay Ahead of Bossware"><img src="https://i.ytimg.com/vi/3a9F3g8--hw/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Anti Idle</p><h3>Keep Teams Green and Stay Ahead of Bossware</h3></article><article class="video"><a class="clip" href="https://www.youtube.com/watch?v=VyQdPAfSjok" data-clip="VyQdPAfSjok" target="_blank" rel="noopener noreferrer" aria-label="Play: Copy Chinese Text from Your Screen via Tesseract OCR"><img src="https://i.ytimg.com/vi/VyQdPAfSjok/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><p class="video-tag">Snipping</p><h3>Copy Chinese Text from Your Screen via Tesseract OCR</h3></article></div>
+    <button type="button" class="reel-move" data-step="1" aria-label="Next videos" hidden>›</button>
+  </div>
+  <div class="panel channel">
+    <span class="channel-mark"><img src="../../assets/icons/youtube.svg" alt=""></span>
+    <div>
+      <h3>The OmniaCMDs Tutorials playlist</h3>
+      <p>New videos are added here as they come out.</p>
+    </div>
+    <p class="channel-actions">
+      <a class="button" href="https://www.youtube.com/playlist?list=PLJ1pRKbZWBuw" target="_blank" rel="noopener noreferrer">Open the playlist</a>
+      <a class="button quiet" href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer">Go to the channel</a>
+    </p>
+  </div>
+</div></section>
+<dialog class="player" aria-label="Tutorials">
+  <div class="player-box">
+    <div class="player-frame"></div>
+    <div class="player-bar">
+      <a class="player-open" href="#" target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+      <button type="button" class="player-close">Close</button>
+    </div>
+  </div>
+</dialog>
+</main>
+<script>
+(function () {
+  var track = document.querySelector(".reel-track");
+  if (!track) return;
+  var moves = document.querySelectorAll(".reel-move");
+  function update() {
+    var more = track.scrollWidth > track.clientWidth + 2;
+    moves.forEach(function (move) {
+      move.hidden = !more;
+      var forward = move.dataset.step === "1";
+      move.disabled = forward ? track.scrollLeft + track.clientWidth >= track.scrollWidth - 2 : track.scrollLeft <= 2;
+    });
+  }
+  moves.forEach(function (move) {
+    move.addEventListener("click", function () {
+      var card = track.querySelector(".video");
+      var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      track.scrollBy({ left: Number(move.dataset.step) * (card.offsetWidth + gap), behavior: "smooth" });
+    });
+  });
+  track.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+})();
+(function () {
+  var player = document.querySelector("dialog.player");
+  if (!player || !player.showModal || location.protocol === "file:") return;
+  var frame = player.querySelector(".player-frame");
+  var open = player.querySelector(".player-open");
+  function shut() { player.close(); }
+  player.addEventListener("close", function () { frame.innerHTML = ""; });
+  player.addEventListener("click", function (event) { if (event.target === player) shut(); });
+  player.querySelector(".player-close").addEventListener("click", shut);
+  document.addEventListener("keydown", function (event) { if (event.key === "Escape" && player.open) shut(); });
+  document.querySelectorAll(".clip[data-clip]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      var video = document.createElement("iframe");
+      video.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.clip + "?autoplay=1&rel=0";
+      video.title = link.getAttribute("aria-label");
+      video.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      video.referrerPolicy = "strict-origin-when-cross-origin";
+      video.allowFullscreen = true;
+      frame.innerHTML = "";
+      frame.appendChild(video);
+      open.href = link.href;
+      player.showModal();
+      player.querySelector(".player-close").focus();
+    });
+  });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <p>OmniaCMDs v1.0.0 - Free software under the GNU GPL v3.</p>
+  <p class="foot-links"><a href="docs.html">Docs</a> · <a href="donate.html">Donate</a> · <a href="https://github.com/pyquerci" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.youtube.com/@pyquerci" target="_blank" rel="noopener noreferrer">YouTube</a> · <a href="https://www.linkedin.com/in/aquerci/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://fewbytes.querci.ovh/" target="_blank" rel="noopener noreferrer">FewBytes</a></p>
+</div></footer>
+</body>
+</html>
